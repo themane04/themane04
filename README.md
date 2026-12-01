@@ -1,4 +1,4 @@
-<a href="https://vekon.studio"><img src="assets/header.png" alt="Marjan Tomev, full-stack developer from Switzerland. I build web apps and rescue broken ones." width="100%"></a>
+<a href="https://vekon.studio"><img src="assets/banner.png" alt="Marjan Tomev, full-stack developer from Switzerland. I build web apps and rescue broken ones." width="100%"></a>
 
 <p align="center">
   <a href="https://vekon.studio"><img src="https://img.shields.io/badge/vekon.studio-E6BD50?style=for-the-badge" alt="vekon.studio"></a>
@@ -26,7 +26,7 @@ Most of my client work lives in private repositories. The full case studies are 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vekon.studio/work/logoo"><img src="assets/work/logoo.jpg" alt="Logoo" width="100%"></a>
+      <a href="https://vekon.studio/work/logoo"><img src="assets/projects/logoo.jpg" alt="Logoo" width="100%"></a>
       <h3><a href="https://vekon.studio/work/logoo">Logoo</a></h3>
       <p>Marketplace for the Swiss construction industry with three roles, Stripe and QR bill payments and a map of all
       26 cantons. Rebuilt while live on my .NET and React blueprints, with 170 automated tests and two minutes of
@@ -34,7 +34,7 @@ Most of my client work lives in private repositories. The full case studies are 
       <p><code>.NET</code> <code>React</code> <code>Stripe</code> <code>Client</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://vekon.studio/work/bkps"><img src="assets/work/bkps.jpg" alt="BKP member platform" width="100%"></a>
+      <a href="https://vekon.studio/work/bkps"><img src="assets/projects/bkps.jpg" alt="BKP member platform" width="100%"></a>
       <h3><a href="https://vekon.studio/work/bkps">BKP member platform</a></h3>
       <p>A Swiss party's platform that around 10 developers had left broken. Audited it, fixed around 35 issues at the
       root, closed the security gaps and built an eight-level role system. Live on bkps.ch.</p>
@@ -43,14 +43,14 @@ Most of my client work lives in private repositories. The full case studies are 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vekon.studio/work/averonGold"><img src="assets/work/averon-gold.jpg" alt="Averon Gold" width="100%"></a>
+      <a href="https://vekon.studio/work/averonGold"><img src="assets/projects/averon-gold.jpg" alt="Averon Gold" width="100%"></a>
       <h3><a href="https://vekon.studio/work/averonGold">Averon Gold</a></h3>
       <p>E-commerce for gold coins and precious metals: a premium, trust-first look with customer accounts and secure
       checkout.</p>
       <p><code>Shopify</code> <code>E-commerce</code> <code>Client</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://vekon.studio/work/stern7"><img src="assets/work/stern7.jpg" alt="Stern7" width="100%"></a>
+      <a href="https://vekon.studio/work/stern7"><img src="assets/projects/stern7.jpg" alt="Stern7" width="100%"></a>
       <h3><a href="https://vekon.studio/work/stern7">Stern7</a></h3>
       <p>Cinematic portfolio for a film producer that replaced an outdated WordPress site with a fast static build: film
       showcase, photo grid and a scroll-driven homepage.</p>
@@ -59,14 +59,14 @@ Most of my client work lives in private repositories. The full case studies are 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vekon.studio/work/siteroast"><img src="assets/work/siteroast.jpg" alt="SiteRoast" width="100%"></a>
+      <a href="https://vekon.studio/work/siteroast"><img src="assets/projects/siteroast.jpg" alt="SiteRoast" width="100%"></a>
       <h3><a href="https://vekon.studio/work/siteroast">SiteRoast</a></h3>
       <p>My own audit tool: crawls a small business website, runs 67 checks in 8 categories and streams a prioritized
       action plan in real time.</p>
       <p><code>SaaS</code> <code>AI</code> <code>WebSocket</code> <code>Own product</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://vekon.studio/work/vaultora"><img src="assets/work/vaultora.jpg" alt="Vaultora" width="100%"></a>
+      <a href="https://vekon.studio/work/vaultora"><img src="assets/projects/vaultora.jpg" alt="Vaultora" width="100%"></a>
       <h3><a href="https://vekon.studio/work/vaultora">Vaultora</a></h3>
       <p>My own stock footage platform: browse and preview with watermarked playback, subscribers get clean,
       high-resolution footage cleared for commercial use.</p>
