@@ -1,10 +1,10 @@
 <a href="https://vekon.studio"><img src="assets/header.png" alt="Marjan Tomev, full-stack developer from Switzerland. I build web apps and rescue broken ones." width="100%"></a>
 
 <p align="center">
-  <a href="https://vekon.studio"><img src="https://img.shields.io/badge/Website-vekon.studio-E6BD50?style=for-the-badge&labelColor=0B0B0B" alt="vekon.studio"></a>
-  <a href="https://www.marjantomev.com"><img src="https://img.shields.io/badge/Personal-marjantomev.com-E6BD50?style=for-the-badge&labelColor=0B0B0B" alt="marjantomev.com"></a>
-  <a href="https://www.linkedin.com/in/marjan-tomev"><img src="https://img.shields.io/badge/LinkedIn-marjan--tomev-E6BD50?style=for-the-badge&labelColor=0B0B0B" alt="LinkedIn"></a>
-  <a href="mailto:info@vekon.studio"><img src="https://img.shields.io/badge/Email-info%40vekon.studio-E6BD50?style=for-the-badge&labelColor=0B0B0B" alt="Email"></a>
+  <a href="https://vekon.studio"><img src="https://img.shields.io/badge/vekon.studio-E6BD50?style=for-the-badge" alt="vekon.studio"></a>
+  <a href="https://www.marjantomev.com"><img src="https://img.shields.io/badge/marjantomev.com-0B0B0B?style=for-the-badge" alt="marjantomev.com"></a>
+  <a href="https://www.linkedin.com/in/marjan-tomev"><img src="https://img.shields.io/badge/LinkedIn-0B0B0B?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:info@vekon.studio"><img src="https://img.shields.io/badge/info%40vekon.studio-0B0B0B?style=for-the-badge" alt="Email info@vekon.studio"></a>
 </p>
 
 ## Hi, I'm Marjan
