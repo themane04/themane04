@@ -18,6 +18,24 @@ projects back on track.
   portfolio sites to platforms, plus rescues of codebases other developers left half-finished. 4.9 ★ on Fiverr.
 - **Next:** Informatiker EFZ (application development) in summer 2027, open to contract work from August 2027.
 
+## Open source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ferienplaner.vekon.studio"><img src="assets/projects/ferienplaner.jpg" alt="Ferienplaner Schweiz" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://ferienplaner.vekon.studio">Ferienplaner Schweiz</a></h3>
+      <p>Free planner for Swiss vacation days: pick your canton and how many days you have, and it shows which days to
+      take off for the longest breaks around the holidays. All 26 cantons with their regional holidays, an optimizer
+      checked against brute force, calendar export, 87 static pages.</p>
+      <p><code>Astro</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>MIT</code></p>
+      <p><a href="https://github.com/themane04/ferienplaner">Code on GitHub</a> · <a href="https://ferienplaner.vekon.studio">ferienplaner.vekon.studio</a></p>
+    </td>
+  </tr>
+</table>
+
 ## Selected work
 
 Most of my client work lives in private repositories. The full case studies are on
