@@ -23,15 +23,15 @@ projects back on track.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ferienplaner.vekon.studio"><img src="assets/projects/ferienplaner.jpg" alt="Ferienplaner Schweiz" width="100%"></a>
+      <a href="https://feria.vekon.studio"><img src="assets/projects/feria.jpg" alt="Feria" width="100%"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://ferienplaner.vekon.studio">Ferienplaner Schweiz</a></h3>
+      <h3><a href="https://feria.vekon.studio">Feria</a></h3>
       <p>Free planner for Swiss vacation days: pick your canton and how many days you have, and it shows which days to
-      take off for the longest breaks around the holidays. All 26 cantons with their regional holidays, an optimizer
-      checked against brute force, calendar export, 87 static pages.</p>
+      take off for the longest breaks around the holidays. All 26 cantons with their regional holidays, in German,
+      French, Italian and Romansh, an optimizer checked against brute force, calendar export, 348 static pages.</p>
       <p><code>Astro</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>MIT</code></p>
-      <p><a href="https://github.com/themane04/ferienplaner">Code on GitHub</a> · <a href="https://ferienplaner.vekon.studio">ferienplaner.vekon.studio</a></p>
+      <p><a href="https://github.com/themane04/feria">Code on GitHub</a> · <a href="https://feria.vekon.studio">feria.vekon.studio</a></p>
     </td>
   </tr>
 </table>
