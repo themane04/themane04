@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="76" viewBox="0 0 1280 76" fill="none" role="img"><title>05 How I Work</title><style>
+.a{animation-fill-mode:both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.up{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.edge{transform-box:fill-box;transform-origin:left;animation:edge 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes edge{from{transform:scaleX(0)}}
+.beam{stroke-dasharray:70 930;animation:beam 9s linear infinite}
+@keyframes beam{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.8);opacity:.35}}
+.kb{transform-box:fill-box;transform-origin:center;animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07) translate(-8px,-4px)}}
+.nudge{animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateX(5px)}}
+
+.spark{animation:spark 6s cubic-bezier(.2,.8,.2,1) 1.2s infinite both}
+@keyframes spark{0%{transform:translateX(0);opacity:0}5%{opacity:1}55%{transform:translateX(992px);opacity:1}60%,100%{transform:translateX(992px);opacity:0}}
+.dia{animation:dia 6s ease-in-out 1.2s infinite}
+@keyframes dia{0%,50%,70%,100%{fill:none}58%{fill:#E6BD50}}</style><defs><path id="g0" d="M690 -20Q502 -20 369 70Q236 161 165 332Q94 502 94 744Q94 985 165 1156Q236 1328 369 1419Q502 1510 690 1510Q878 1510 1012 1418Q1145 1327 1216 1156Q1287 985 1287 744Q1287 502 1216 332Q1146 161 1012 70Q879 -20 690 -20ZM690 233Q782 233 846 293Q909 353 942 467Q976 581 976 744Q976 908 942 1023Q909 1138 846 1198Q782 1258 690 1258Q599 1258 535 1198Q471 1137 438 1022Q405 908 405 744Q405 581 438 467Q471 353 535 293Q599 233 690 233Z"/><path id="g1" d="M628 -20Q475 -20 356 36Q236 93 166 192Q97 291 93 418H391Q394 360 426 316Q459 271 512 246Q565 222 628 222Q703 222 760 256Q818 289 851 349Q884 409 884 488Q884 567 850 628Q817 690 758 724Q700 758 623 758Q556 758 494 732Q433 705 399 660L125 708L196 1490H1098V1238H449L411 861H419Q459 915 538 950Q616 985 712 985Q813 985 898 949Q984 913 1047 848Q1110 782 1145 692Q1180 602 1180 495Q1180 345 1110 229Q1041 113 916 46Q792 -20 628 -20Z"/><path id="g2" d="M78 0V1760H428V1131H594V1760H944V0H594V798H428V0Z"/><path id="g3" d="M498 -16Q287 -16 176 112Q64 239 64 480V1316Q64 1542 174 1659Q285 1776 498 1776Q711 1776 822 1659Q932 1542 932 1316V480Q932 239 820 112Q709 -16 498 -16ZM501 308Q581 308 581 463V1322Q581 1452 503 1452Q415 1452 415 1319V461Q415 379 435 344Q455 308 501 308Z"/><path id="g4" d="M216 0 27 1760H371L468 649L567 1760H895L989 649L1083 1760H1431L1239 0H817L729 847L645 0Z"/><path id="g5" d="M62 0V1760H402V0Z"/><path id="g6" d="M78 0V1760H618Q753 1760 822 1698Q891 1637 914 1526Q938 1416 938 1267Q938 1123 902 1037Q865 951 764 918Q847 901 880 836Q914 770 914 666V0H567V689Q567 766 536 784Q504 803 434 803V0ZM436 1108H521Q594 1108 594 1267Q594 1370 578 1402Q562 1434 518 1434H436Z"/><path id="g7" d="M78 0V1760H426V1055L590 1760H944L747 954L985 0H620L428 852V0Z"/></defs>
+<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#E6BD50"/><stop offset="1" stop-color="#E6BD50" stop-opacity=".05"/></linearGradient></defs>
+<g class="a up"><g fill="#A8842A" ><use href="#g0" transform="matrix(0.0068359 0 0 -0.0068359 0 46)"/><use href="#g1" transform="matrix(0.0068359 0 0 -0.0068359 12.4 46)"/></g><g fill="#0B0B0B" ><use href="#g2" transform="matrix(0.018555 0 0 -0.018555 46 54)"/><use href="#g3" transform="matrix(0.018555 0 0 -0.018555 66.5 54)"/><use href="#g4" transform="matrix(0.018555 0 0 -0.018555 86.4 54)"/><use href="#g5" transform="matrix(0.018555 0 0 -0.018555 125.4 54)"/><use href="#g4" transform="matrix(0.018555 0 0 -0.018555 145.9 54)"/><use href="#g3" transform="matrix(0.018555 0 0 -0.018555 174.5 54)"/><use href="#g6" transform="matrix(0.018555 0 0 -0.018555 194.5 54)"/><use href="#g7" transform="matrix(0.018555 0 0 -0.018555 214.1 54)"/></g></g>
+<rect class="a edge" x="258" y="37.5" width="998" height="1.5" fill="url(#ln)" style="animation-delay:.25s"/>
+<circle class="a spark" cx="258" cy="38.25" r="2.5" fill="#E6BD50"/>
+<rect class="a dia" x="1264" y="33" width="10" height="10" transform="rotate(45 1269 38)" fill="none" stroke="#E6BD50" stroke-width="1.5"/></svg>
