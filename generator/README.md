@@ -6,7 +6,7 @@ in a README, but it shows SVG images, and CSS animations inside an SVG still run
 
 ```
 python3 header.py   # assets/header.svg
-python3 parts.py    # everything else: titles, about, stats, Feria, work cards, stack, how I work, footer, buttons
+python3 parts.py    # everything else: titles, about, stats, Feria, Clavis, work cards, stack, how I work, footer, buttons
 ```
 
 Needs Python with `fonttools` and `Pillow`.

@@ -34,6 +34,15 @@
 
 <br>
 
+<a href="https://clavis.vekon.studio"><img src="assets/clavis.svg" alt="Clavis: free planner for ending a rented flat in Switzerland. Enter what your lease says, and it shows the earliest day you can move out, the last day your termination letter has to arrive and when to post it, with weekends and cantonal holidays, and writes the letter. All 26 cantons, four languages, 128 static pages. Astro, React, TypeScript, Tailwind, MIT." width="100%"></a>
+
+<p align="center">
+  <a href="https://clavis.vekon.studio"><img src="assets/btn-clavis.svg" alt="Open Clavis" height="44"></a>
+  <a href="https://github.com/themane04/clavis"><img src="assets/btn-code.svg" alt="Code on GitHub" height="44"></a>
+</p>
+
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-selected-work-dark.svg">
   <img src="assets/title-selected-work-light.svg" alt="03 Selected work" width="100%">

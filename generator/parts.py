@@ -1,4 +1,4 @@
-"""Everything below the header: section titles, about, stats, Feria, work cards, stack, how I work, footer, buttons."""
+"""Everything below the header: section titles, about, stats, Feria, Clavis, work cards, stack, how I work, footer, buttons."""
 
 from lib import (ANTON, ASSETS, CARD, EASE, GOLD, GOLD_DARK, INTER5, INTER6, INTER7, LINE, MONO, MONO7, MUTED, OUT,
                  TEXT, WHITE, arrow, check, icon_d, jpeg, lion_symbol, num, rounded_rect_path, save, star, svg)
@@ -232,6 +232,65 @@ def feria():
 .callabel{animation:callabel 6s ease-out 1.2s infinite both}
 @keyframes callabel{0%,26%{opacity:0;transform:translateX(-8px)}34%,88%{opacity:1;transform:none}96%,100%{opacity:0}}"""
     save("feria.svg", svg(W, h, "".join(body), css, "Feria: free Swiss bridge-day planner, open source"))
+
+
+# ---------------------------------------------------------------- Clavis (featured)
+
+def clavis():
+    h = 480
+    img = jpeg(PROJECTS / "clavis.jpg", 1200, 800, quality=80)
+    x0 = 676
+    body = [frame(W, h, 1)]
+    body.append(f"""<defs><clipPath id="im"><rect x="28" y="40" width="600" height="400" rx="14"/></clipPath></defs>
+<g class="a up"><g clip-path="url(#im)"><rect x="28" y="40" width="600" height="400" fill="#000"/>
+<image class="kb" href="{img}" x="28" y="40" width="600" height="400"/></g>
+<rect x="28" y="40" width="600" height="400" rx="14" stroke="{LINE}"/></g>""")
+    p1, w1 = pill(x0, 40, "OPEN SOURCE · MIT", GOLD, "#5a4a1e", "#0B0B0B", 11, 3, INTER7, 28)
+    live = INTER7.path("LIVE", x0 + w1 + 34, 58.2, 11, TEXT, ls=3)
+    body.append(f'<g class="a up" style="animation-delay:.15s">{p1}<circle class="pulse" cx="{num(x0 + w1 + 22)}" cy="54" r="4" fill="#3DDC84"/>'
+                f'<circle cx="{num(x0 + w1 + 22)}" cy="54" r="4" fill="#3DDC84"/>{live}</g>')
+    body.append(f'<g class="a up" style="animation-delay:.25s">{ANTON.path("CLAVIS", x0, 140, 64, WHITE, ls=2)}</g>')
+    body.append(f'<g class="a up" style="animation-delay:.35s">{INTER6.path("Swiss lease termination planner, free for everyone", x0, 176, 18, GOLD)}</g>')
+    desc = ("Enter what your lease says and it shows the earliest day you can move out, the last day your letter has to "
+            "arrive and when to post it, with weekends and cantonal holidays. Writes the termination letter too. All "
+            "26 cantons, four languages.")
+    for i, ln in enumerate(INTER5.wrap(desc, 15.5, W - x0 - 40)):
+        body.append(f'<g class="a up" style="animation-delay:{.4 + i * .06:.2f}s">{INTER5.path(ln, x0, 214 + i * 24, 15.5, TEXT)}</g>')
+    # the way to the end of the lease: post, arrive, notice period, move out
+    cy = 340
+    gap = 108
+    steps = [("POST BY", "TUE 29 DEC", GOLD, False), ("ARRIVES BY", "THU 31 DEC", "#E5484D", False),
+             ("NOTICE", "3 MONTHS", "#9a9a9a", True), ("MOVE OUT", "WED 31 MAR", "#3DDC84", False)]
+    line = []
+    line.append(f'<path d="M{x0 + 9} {cy}H{x0 + 3 * gap + 9}" stroke="#2e2e2e" stroke-width="2"/>')
+    line.append(f'<path class="a track" d="M{x0 + 9} {cy}H{x0 + 3 * gap + 9}" stroke="{GOLD}" stroke-width="2" pathLength="1" fill="none"/>')
+    for i, (label, value, color, ring) in enumerate(steps):
+        x = x0 + i * gap + 9
+        dot = (f'<circle cx="{x}" cy="{cy}" r="8" fill="#0B0B0B" stroke="{color}" stroke-width="2.5"/>' if ring
+               else f'<circle cx="{x}" cy="{cy}" r="9" fill="{color}"/>')
+        line.append(f'<circle cx="{x}" cy="{cy}" r="9" fill="#0d0d0d" stroke="#2e2e2e"/>')
+        line.append(f'<g class="a step s{i}">{dot}</g>')
+        line.append(f'<g class="a steptxt s{i}">{INTER7.path(label, x - 9, cy + 30, 10.5, MUTED, ls=1.5)}'
+                    f'{INTER7.path(value, x - 9, cy + 48, 12.5, WHITE, ls=.5)}</g>')
+    body.append(f'<g class="a up" style="animation-delay:.6s">{"".join(line)}</g>')
+    tx = x0
+    tags = []
+    for t in ["Astro", "React", "TypeScript", "Tailwind", "128 static pages"]:
+        p, pw = pill(tx, 410, t, TEXT, "#333", "#0B0B0B", 12, .3, INTER6, 28)
+        tags.append(p)
+        tx += pw + 8
+    body.append(f'<g class="a up" style="animation-delay:.7s">{"".join(tags)}</g>')
+    delays = "".join(
+        f".s{i}{{animation-delay:{1.2 + i * .5:.1f}s}}" for i in range(4))
+    css = INTRO_CSS + """
+.track{stroke-dasharray:1;animation:track 7s linear 1.2s infinite both}
+@keyframes track{0%{stroke-dashoffset:1}22%,88%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+.step{transform-box:fill-box;transform-origin:center;animation:step 7s cubic-bezier(.3,1.5,.5,1) infinite both}
+@keyframes step{0%{transform:scale(0)}6%,80%{transform:scale(1)}88%,100%{transform:scale(0)}}
+.steptxt{animation:steptxt 7s ease-out infinite both}
+@keyframes steptxt{0%{opacity:0;transform:translateY(6px)}6%,80%{opacity:1;transform:none}88%,100%{opacity:0}}
+""" + delays
+    save("clavis.svg", svg(W, h, "".join(body), css, "Clavis: free Swiss lease termination planner, open source"))
 
 
 # ---------------------------------------------------------------- work cards
@@ -474,7 +533,8 @@ def buttons():
     h = 56
     specs = [("btn-vekon", "vekon.studio", None, True), ("btn-site", "marjantomev.com", globe, False),
              ("btn-linkedin", "LinkedIn", linkedin, False), ("btn-email", "info@vekon.studio", envelope, False),
-             ("btn-feria", "Open Feria", None, True), ("btn-code", "Code on GitHub", github, False)]
+             ("btn-feria", "Open Feria", None, True), ("btn-clavis", "Open Clavis", None, True),
+             ("btn-code", "Code on GitHub", github, False)]
     for name, label, ico, gold in specs:
         tw = INTER7.width(label, 17, .2)
         icw = 30 if ico else 0
@@ -506,6 +566,7 @@ if __name__ == "__main__":
     about()
     stats()
     feria()
+    clavis()
     cards()
     stack()
     how()
