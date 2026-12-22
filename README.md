@@ -14,9 +14,9 @@
   <img src="assets/title-about-light.svg" alt="01 About" width="100%">
 </picture>
 
-<img src="assets/about.svg" alt="Hi, I'm Marjan. Full-stack developer from Switzerland. I build web apps end to end with .NET, Angular and React, and I get stuck projects back on track. Now: production apps at Swiss Post and PostFinance in agile teams with ASP.NET Core, Angular, Spring Boot, PostgreSQL, Azure and CI/CD. Studio: Vekon Studio, my own studio next to the apprenticeship, 25+ client projects plus rescues of half-finished codebases. Next: Informatiker EFZ (application development) in summer 2027, open to contract work from August 2027." width="100%">
+<img src="assets/about.svg" alt="Hi, I'm Marjan. Full-stack developer from Switzerland. I build web apps end to end with .NET, Angular and React, and I get stuck projects back on track. Now: production apps at Swiss Post and PostFinance in agile teams with ASP.NET Core, Angular, Spring Boot, PostgreSQL, Azure and CI/CD. Studio: Vekon Studio, my own studio, 25+ client projects plus rescues of half-finished codebases. Available: open for projects of any size, from websites to full web apps and rescues." width="100%">
 
-<img src="assets/stats.svg" alt="25+ client projects, 4.9 rating on Fiverr, 4 own blueprints, Informatiker EFZ 2027" width="100%">
+<img src="assets/stats.svg" alt="25+ client projects, 4.9 rating on Fiverr, 4 own blueprints, 100% available" width="100%">
 
 <br><br>
 

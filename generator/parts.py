@@ -72,10 +72,11 @@ def about():
         ("NOW", "Swiss Post & PostFinance",
          "Production apps in agile teams with ASP.NET Core, Angular, Spring Boot, PostgreSQL, Azure and CI/CD."),
         ("STUDIO", "Vekon Studio",
-         "My own studio next to the apprenticeship: 25+ client projects, from portfolio sites to platforms, plus rescues "
+         "My own studio: 25+ client projects, from portfolio sites to platforms, plus rescues "
          "of codebases other developers left half-finished."),
-        ("NEXT", "Informatiker EFZ 2027",
-         "Application development, finishing in summer 2027. Open to contract work from August 2027."),
+        ("AVAILABLE", "Open for projects",
+         "Projects of any size, from websites to full web apps and rescues. Write to info@vekon.studio and we'll find "
+         "what fits."),
     ]
     intro = ("Full-stack developer from Switzerland. I build web apps end to end with .NET, Angular and React, "
              "and I get stuck projects back on track.")
@@ -113,7 +114,7 @@ def about():
 def stats():
     h = 180
     items = [("25", "+", "CLIENT PROJECTS"), ("4.9", "star", "RATING ON FIVERR"), ("4", "", "OWN BLUEPRINTS"),
-             ("2027", "", "INFORMATIKER EFZ")]
+             ("100", "%", "AVAILABLE")]
     size, base = 66, 100
     cap = ANTON.cap * size
     step = cap + 34
@@ -126,8 +127,8 @@ def stats():
         if i:
             body.append(f'<rect x="{num(colw * i)}" y="40" width="1" height="{h - 80}" fill="{LINE}"/>')
         ew = 0
-        if extra == "+":
-            ew = ANTON.width("+", size) + 2
+        if extra in ("+", "%"):
+            ew = ANTON.width(extra, size) + 2
         elif extra == "star":
             ew = 34
         tw = ANTON.width(val, size, 2) + ew
@@ -146,8 +147,8 @@ def stats():
             else:
                 body.append(ANTON.path(ch, x, base, size, WHITE))
             x += cw + 2
-        if extra == "+":
-            body.append(f'<g class="a pop" style="animation-delay:{2.2 + i * .1:.2f}s">{ANTON.path("+", x, base, size, GOLD)}</g>')
+        if extra in ("+", "%"):
+            body.append(f'<g class="a pop" style="animation-delay:{2.2 + i * .1:.2f}s">{ANTON.path(extra, x, base, size, GOLD)}</g>')
         elif extra == "star":
             body.append(f'<g class="a pop" style="animation-delay:2.3s">{star(x + 17, base - cap + 14, 14, GOLD)}</g>')
         body.append(f'<g class="a up" style="animation-delay:{.5 + i * .12:.2f}s">{INTER7.path(label, cx, base + 36, 12, MUTED, ls=3, anchor="middle")}</g>')
@@ -156,7 +157,7 @@ def stats():
 @keyframes roll{{from{{transform:translateY(0)}}}}
 .pop{{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}}
 @keyframes pop{{from{{transform:scale(0);opacity:0}}}}"""
-    save("stats.svg", svg(W, h, "".join(body), css, "25+ client projects, 4.9 rating on Fiverr, 4 own blueprints, Informatiker EFZ 2027"))
+    save("stats.svg", svg(W, h, "".join(body), css, "25+ client projects, 4.9 rating on Fiverr, 4 own blueprints, 100% available"))
 
 
 # ---------------------------------------------------------------- Feria (featured)
